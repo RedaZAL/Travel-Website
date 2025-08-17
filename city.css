@@ -1,0 +1,223 @@
+/* ========== General Styles ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  background: #030712;;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ========== Header ========== */
+.city-header {
+  background: #030712;;
+  padding: 1rem 0;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.city-header .back-button {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.city-header .back-button:hover {
+  color: #ffce54;
+}
+
+.city-title {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* ========== Hero Section ========== */
+.city-hero {
+  position: relative;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.6));
+}
+
+.hero-content {
+  position: absolute;
+  text-align: center;
+  color: #fff;
+  animation: fadeIn 2s ease;
+}
+
+.city-tagline {
+  font-size: 1.5rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+/* ========== Sections ========== */
+.city-section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Info Section */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.info-card {
+  background: #009ccd;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-8px);
+}
+
+.info-card h3 {
+  color: #000000;
+  margin-bottom: 0.8rem;
+}
+
+.facts-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Activities */
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 2rem;
+}
+
+.activity-card {
+  background: #009ccd;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.activity-card:hover {
+  transform: translateY(-8px);
+}
+
+.activity-image {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+}
+
+.activity-card h3 {
+  margin: 1rem;
+  color: #000000;
+}
+
+.activity-card p {
+  margin: 0 1rem 1.5rem;
+}
+
+/* Landmarks */
+.landmarks-slider {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 2rem;
+}
+
+.landmark-card {
+  background: #009ccd;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.landmark-card:hover {
+  transform: translateY(-8px);
+}
+
+.landmark-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.landmark-card h3 {
+  color: #000000;
+  margin: 1rem 0 0.5rem;
+}
+
+/* ========== Footer ========== */
+.city-footer {
+  background: #030712;;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+.city-footer p {
+  margin: 0.5rem 0;
+  opacity: 0.9;
+}
+
+/* ========== Animations ========== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+  .city-title {
+    font-size: 1.5rem;
+  }
+  .city-tagline {
+    font-size: 1.2rem;
+  }
+}

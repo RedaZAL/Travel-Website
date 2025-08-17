@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Explorer | City Details</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="city.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header with Back Button -->
+    <header class="city-header">
+        <div class="container">
+            <a href="index.html" class="back-button">
+                &larr; Back to Destinations
+            </a>
+            <h1 class="city-title" id="city-name">New York</h1>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <div class="city-hero">
+        <div class="hero-overlay"></div>
+        <img src="./assets/new-york.jpeg" alt="New York Skyline" class="hero-image" id="city-image">
+        <div class="hero-content">
+            <div class="container">
+                <p class="city-tagline" id="city-tagline">The city that never sleeps</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="city-main container">
+        <!-- Information Section -->
+        <section class="city-section" id="information">
+            <h2 class="section-title">City Information</h2>
+            <div class="section-content">
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h3>About</h3>
+                        <p id="city-description">New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean. At its core is Manhattan, a densely populated borough that's among the world's major commercial, financial and cultural centers.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Quick Facts</h3>
+                        <ul class="facts-list" id="city-facts">
+                            <li><strong>Population:</strong> 8.4 million</li>
+                            <li><strong>Language:</strong> English</li>
+                            <li><strong>Currency:</strong> US Dollar (USD)</li>
+                            <li><strong>Best Time to Visit:</strong> April-June, September-November</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section class="city-section" id="activities">
+            <h2 class="section-title">Top Activities</h2>
+            <div class="activities-grid" id="activities-list">
+                <div class="activity-card">
+                    <div class="activity-image" style="background-image: url('./assets/Statue-of-Liberty-Tour.jpeg');"></div>
+                    <h3>Statue of Liberty Tour</h3>
+                    <p>Visit this iconic symbol of freedom and enjoy panoramic views from the crown.</p>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-image" style="background-image: url('./assets/Park.jpeg');"></div>
+                    <h3>Central Park Bike Ride</h3>
+                    <p>Explore the park's 843 acres of greenery and famous landmarks.</p>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-image" style="background-image: url('./assets/Brooklyn\ Bridge.jpeg');"></div>
+                    <h3>Broadway Show</h3>
+                    <p>Experience world-class theater in the heart of Manhattan.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Landmarks Section -->
+        <section class="city-section" id="landmarks">
+            <h2 class="section-title">Archaeological Landmarks</h2>
+            <div class="landmarks-slider">
+                <div class="landmark-card">
+                    <img src="./assets/Empire.jpg" alt="Empire State Building">
+                    <h3>Empire State Building</h3>
+                    <p>This 102-story Art Deco skyscraper in Midtown Manhattan offers observation decks with stunning views.</p>
+                </div>
+                <div class="landmark-card">
+                    <img src="./assets/Times Square.jpeg" alt="Times Square">
+                    <h3>Times Square</h3>
+                    <p>The bustling hub of the Broadway Theater District, known for its bright neon signs and advertisements.</p>
+                </div>
+                <div class="landmark-card">
+                    <img src="./assets/Brooklyn Bridge.jpeg" alt="Brooklyn Bridge">
+                    <h3>Brooklyn Bridge</h3>
+                    <p>This hybrid cable-stayed/suspension bridge connects Manhattan and Brooklyn across the East River.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="city-footer">
+        <div class="container">
+       <p class="mb-4 text-gray-600">&copy; 2025 RedaZAL. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="city.js"></script>
+</body>
+</html>
+
+</body>
+</html>
